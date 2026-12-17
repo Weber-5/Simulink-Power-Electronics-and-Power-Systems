@@ -1,0 +1,17 @@
+# MATLAB and Simulink generated files
+slprj/
+sccprj/
+*.slxc
+*.asv
+*.autosave
+*.slx.r*
+*.mdl.r*
+*_ert_rtw/
+*_grt_rtw/
+codegen/
+*.mex*
+# Local settings
+.env
+.env.*
+Thumbs.db
+.DS_Store
